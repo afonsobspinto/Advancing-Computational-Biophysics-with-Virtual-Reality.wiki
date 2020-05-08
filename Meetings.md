@@ -1,4 +1,4 @@
-- [Meeting 22/04/2020](https://github.com/afonsobspinto/Advancing-Computational-Biophysics-with-Virtual-Reality/wiki/Meeting-08-05-2020)
+- [Meeting 08/05/2020](https://github.com/afonsobspinto/Advancing-Computational-Biophysics-with-Virtual-Reality/wiki/Meeting-08-05-2020)
 - [Meeting 22/04/2020](https://github.com/afonsobspinto/Advancing-Computational-Biophysics-with-Virtual-Reality/wiki/Meeting-22-04--2020)
 - [Meeting 14/04/2020](https://github.com/afonsobspinto/Advancing-Computational-Biophysics-with-Virtual-Reality/wiki/Meeting-14-04-2020)
 - [Meeting 03/04/2020](https://github.com/afonsobspinto/Advancing-Computational-Biophysics-with-Virtual-Reality/wiki/Meeting-03-04-2020)
